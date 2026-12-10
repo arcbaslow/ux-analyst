@@ -34,7 +34,7 @@ You ask: "Why do mobile users keep tapping the product photo?" The skill reads t
 
 ### Check whether the CTA is seen
 
-You ask: "Is the lead form too far down?" The skill takes the 50% and 25% reach lines from Clarity's scroll data for mobile and desktop and places the form by its measured position on the live page. You get whether it sits above the 50% or the 25% reach line on each device, and where to move it.
+You ask: "Is the lead form too far down?" The skill checks what brings the form into view on mobile and desktop. When page scrolling reveals a form in document flow, Clarity’s 50% and 25% reach lines give a page-depth proxy. They do not count form impressions. A control visible at load that stays pinned needs no depth comparison. When the form stays clipped until an inner panel scrolls, its reach is not measurable from the page scroll map. That map alone cannot justify moving the form. Valid click and funnel evidence still informs the finding.
 
 <br clear="all">
 
